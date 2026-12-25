@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Kavya Reddy 👋
 
-<!--
-**kavyareddy7569/kavyareddy7569** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & ML) Student | Aspiring Data Analyst & Software Developer
 
-Here are some ideas to get you started:
+## About Me
+- Interested in Data Analytics, Artificial Intelligence and Software Development.
+- Passionate about building practical projects and learning new technologies.
+- Exploring opportunities as a fresher.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+- **Languages:** Python, JavaScript, HTML, CSS
+- **Frontend:** React.js, Streamlit
+- **Backend:** Node.js, Express.js
+- **Database:** MySQL
+- **Tools:** Git, GitHub, VS Code
+
+## Projects
+- **StaySmart:** AI-Powered Smart Hostel Finder
+- **NutriGen:** Personalized AI Meal Planner
+- **KisanShare:** P2P Farm Equipment Rental Marketplace
+
+## Connect With Me
+- LinkedIn: Add your LinkedIn profile URL
+- GitHub: https://github.com/kavyareddy7569
